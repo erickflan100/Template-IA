@@ -62,24 +62,53 @@ Utilizei o modelo de pesquisa e decisão, alterei todo ele para a IA conseguir e
 
 [Modelo-pesquisa-decisao]
 
-```text
-Cole aqui o seu segundo atalho, já adaptado.
-```
+[inflacao-gasolina]
 
 ### Minha Delegação
 
-```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
-```
+Quero pesquisar petróleo para verificar se teremos aumento de preço da gasolina.
+
+1. Explique o tema de forma clara.
+2. Separe fatos, interpretações e pontos ainda incertos.
+3. Quando a resposta depender de informação externa ou atual, busque e apresente fontes.
+4. Mostre quais evidências sustentam as principais afirmações.
+5. Sinalize divergências entre fontes quando existirem.
+6. Ao final, resuma o que está bem sustentado e o que ainda precisa ser verificado.
+
+Formato desejado: [resumo / tabela / tópicos / comparação]
+
+PERGUNTA
+O PIB do Brasil pode cair conforme a escala 5x2 e reforma tributária?
+
+PESQUISA
+https://www.infomoney.com.br/
+https://www.moneytimes.com.br/
+
+FONTES E EVIDÊNCIAS
+https://veja.abril.com.br/economia/fmi-faz-alerta-sobre-o-que-espera-a-economia-brasileira-em-2027/
+https://g1.globo.com/economia/noticia/2026/12/17/banco-central-corta-projecao-de-crescimento-do-pib-para-07percent-em-2027-pior-resultado-em-sete-anos-e-preve-mais-inflacao.ghtml
+
+CRITÉRIOS
+Valide com as informações que temos nas notícias.
+- O PIB deve cair com as lojas fechando por conta da escala 5x2.
+- O PIB deve cair com o aumento dos imposto.
+- Reforma tributária derrubara o PIB.
+
+COMPARAÇÃO
+Compare com dados históricos de países que tiveram ou enfrentam problemas após as medidas tomadas.
+
+DECISÃO
+Concluo que o pib irá ficar negativo em 2027.
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+Não cheguei a fazer ajustes, apenas informei o que queria, acima está as perguntas realizadas.
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/61488d4b-caab-4f4a-a870-946291084938" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/02d7284c-5207-437c-8010-0e84a7155ba3" />
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+Melhorou as pesquisas, me deu um ganho de tempo e como ela trás as fontes consigo analisar e validar o resultado que foi entregue.
