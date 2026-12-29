@@ -60,10 +60,7 @@ Escolhi uma tarefa olhando para o cenário do PIB brasileiro e remete a todo um 
 
 Utilizei o modelo de pesquisa e decisão, alterei todo ele para a IA conseguir entender o que seria a pesquisa e qual a decisão tomar.
 
-[02-templates]
-```text
-Cole aqui o seu primeiro atalho, já adaptado.
-```
+[Modelo-pesquisa-decisao]
 
 ```text
 Cole aqui o seu segundo atalho, já adaptado.
