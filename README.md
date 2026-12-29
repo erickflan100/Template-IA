@@ -54,12 +54,13 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+Escolhi uma tarefa olhando para o cenário do PIB brasileiro e remete a todo um país.
 
 ### Meus Atalhos
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+Utilizei o modelo de pesquisa e decisão, alterei todo ele para a IA conseguir entender o que seria a pesquisa e qual a decisão tomar.
 
+[02-templates]
 ```text
 Cole aqui o seu primeiro atalho, já adaptado.
 ```
